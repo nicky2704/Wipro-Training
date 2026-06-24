@@ -1,0 +1,34 @@
+## THEORY OF JAVA PROGRAMMING ##
+* Constructor -> is a method which envoke automatically when the class of the object created
+-> class name and method name -> same
+eg:-
+class Add {
+    Add() {
+        int a = 1, b = 2;
+        s.o.p(a+b);
+    }
+    psvm() {
+        Add obj = new Add();
+    }
+}
+* Types of Constructor :-
+1. Default Constructor
+    class Add() {
+        Add() {
+
+        }
+    }
+2. Parameterized Constructor
+    class Add() {
+        Add(int a, int b) {
+
+        }
+    }
+
+ ## Count the number of tokens
+    printf("i=%d, &i=%x",i, &i);
+    =>10 token (every single thing count as a token except the things in double qoute -> they consider as one token)
+
+Q: Initialize two character variables in a program and display the characters in alphabetical order. 
+eg.1>if first character is s and second is e then O/P: e,s.
+eg.2>if first character is a and second is e then O/P: a.e.
