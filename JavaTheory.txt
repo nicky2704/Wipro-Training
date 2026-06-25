@@ -32,3 +32,29 @@ class Add {
 Q: Initialize two character variables in a program and display the characters in alphabetical order. 
 eg.1>if first character is s and second is e then O/P: e,s.
 eg.2>if first character is a and second is e then O/P: a.e.
+
+*STRINGS*
+-> character: ~is enclose with single qoute
+            ~single character
+            ~eg: 'd' , 'r'
+-> Strings:  ~is enclose with double qoute
+            ~group of characters
+            ~eg: "hey" , "tea"
+
+1>Palindrome: eg- 151
+2>Perfect: eg- 6(1+2+3=6 (some of multiples))
+3>Strong: eg-145 = (1! + 4! + 5!)
+
+Nibble = 4 bits
+1 Byte = 8 bits
+1 KB = 1024 Bytes
+1 MB = 1024 KB
+1 GB = 1024 MB
+1 TB = 1024 GB
+1 PB = 1024 TB
+1 EB = 1024 PB
+1 ZB = 1024 EB
+
+*ARRAYS*
+-> Collection of elements with similat data type 
+
