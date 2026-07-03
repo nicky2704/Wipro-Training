@@ -167,3 +167,48 @@ Q. program to print date ?
 Q. program to print array element ??
 
 **InterFaces**
+-> implements keyword use for interfaces
+
+***Exception Handling***
+it is a mechanism to handle runtime errors so that normal flow of program can be maintained
+-> exception means abnormal termination 
+# Types of exception
+    1. checked(compile)
+        - I/O exception
+        - SQL
+        - interupt
+    2. unchecked(runtime)
+        -arrayIndexOutOfBound
+        -null pointer
+        -arithmetic
+    3. error(irrecoverable)
+        -out of memory
+        -virtual machine
+        -assertion
+-> following keyword are uesd in exception handling 
+
+Q. program that take input size of the array and element in the aaray. 
+the program then ask user to enyter particular index and print element at that index
+this program may generate arrayIndexOutOfBound exception. use exception mechanism to handle this exception
+in the catch block print the class name of exception
+
+Q. Write a class MathOperation which accepts integers from command line. createe an array using these parameters.
+loop through the array and obtain the sum and average of all the elemnets. display the result.
+check for various exceptions that may rise like ArithmeticException, NumberFormatException, and so on.
+
+**Wrapper Classes**
+It is a class that convert primitive data type into an object
+This process is called AutoBoxing(primitive -> object)
+
+byte -> Byte
+short -> Short 
+int -> Integer 
+long -> Long 
+float -> Float 
+double -> Double 
+boolean -> Boolean 
+char -> Character 
+
+Q. program tp print the range of primitive data type(byte, short, int, long, float, double)
+
+Q. program to print the number in words between 1 to 5
